@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fintech FIAP - Painel de Fechamento Financeiro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="min-h-screen bg-white text-slate-900">
+  <div class="min-h-screen flex flex-col md:flex-row">
+    <aside class="menu-lateral w-full md:w-64 shrink-0 px-6 py-8">
+      <div class="marca-container mb-10">
+        <span class="marca-titulo text-2xl font-bold tracking-wide">FINTECH</span>
+        <span class="marca-subtitulo text-[10px] font-semibold uppercase tracking-wider">FIAP</span>
+      </div>
+
+      <nav class="flex flex-col space-y-5 text-sm">
+        <a href="#" class="item-menu font-semibold text-[#e59a1c]">
+          <span class="ponto-ativo"></span>
+          <span>Dashboard</span>
+        </a>
+        <a href="#" class="item-menu text-slate-200 hover:text-white transition-colors">
+          <span class="ponto-inativo"></span>
+          <span>Registrar Renda</span>
+        </a>
+        <a href="#" class="item-menu text-slate-200 hover:text-white transition-colors">
+          <span class="ponto-inativo"></span>
+          <span>Despesas Variáveis</span>
+        </a>
+        <a href="#" class="item-menu text-slate-200 hover:text-white transition-colors">
+          <span class="ponto-inativo"></span>
+          <span>Despesas Fixas</span>
+        </a>
+        <a href="#" class="item-menu text-slate-200 hover:text-white transition-colors">
+          <span class="ponto-inativo"></span>
+          <span>Histórico / Edição</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="flex-1 px-6 py-8 md:px-10">
+      <h1 class="text-2xl md:text-[28px] font-bold text-slate-900 mb-7">
+        Painel de Fechamento Financeiro
+      </h1>
+
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+        <div class="card-box card-resumo card-saldo">
+          <p class="text-sm text-slate-600">Saldo Disponível</p>
+          <p class="text-3xl font-bold text-slate-900 mt-4">R$4.950,00</p>
+        </div>
+
+        <div class="card-box card-resumo">
+          <p class="text-sm text-slate-600">Receita Mensal</p>
+          <p class="valor-positivo text-3xl mt-4">R$6.550,00</p>
+        </div>
+
+        <div class="card-box card-resumo">
+          <p class="text-sm text-slate-600">Despesas Totais</p>
+          <p class="valor-negativo text-3xl mt-4">R$1.650,00</p>
+        </div>
+      </section>
+
+      <section class="card-box">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="w-9 h-9 rounded-full bg-slate-300/80 text-slate-800 font-bold text-sm flex items-center justify-center shrink-0">
+            R$
+          </span>
+          <h2 class="text-lg font-bold text-slate-900">Últimas Transações</h2>
+        </div>
+
+        <div class="divide-y divide-slate-200/80">
+          <div class="flex items-center justify-between gap-4 py-4">
+            <div class="flex items-center gap-3">
+              <span class="text-lg" aria-hidden="true">🛒</span>
+              <span class="text-sm text-slate-800">
+                <strong class="font-semibold">Alimentação</strong> - 05/10/2026
+              </span>
+            </div>
+            <span class="valor-negativo text-sm whitespace-nowrap">R$450,00</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-4 py-4">
+            <div class="flex items-center gap-3">
+              <span class="text-lg" aria-hidden="true">💼</span>
+              <span class="text-sm text-slate-800">
+                <strong class="font-semibold">Salário</strong> - 02/10/2026
+              </span>
+            </div>
+            <span class="valor-positivo text-sm whitespace-nowrap">R$6.500,00</span>
+          </div>
+
+          <div class="flex items-center justify-between gap-4 py-4">
+            <div class="flex items-center gap-3">
+              <span class="text-lg" aria-hidden="true">🏠</span>
+              <span class="text-sm text-slate-800">
+                <strong class="font-semibold">Moradia</strong> - 01/10/2026
+              </span>
+            </div>
+            <span class="valor-negativo text-sm whitespace-nowrap">R$1.200,00</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

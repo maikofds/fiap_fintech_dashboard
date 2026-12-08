@@ -1,0 +1,94 @@
+:root {
+  --cor-menu-escuro: #161722;
+  --cor-fundo-card: #eef2f6;
+  --cor-destaque-amarelo: #e59a1c;
+  --cor-borda-azul: #1d74f5;
+  --cor-receita: #16a34a;
+  --cor-despesa: #b91c1c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.menu-lateral {
+  background-color: var(--cor-menu-escuro);
+  color: #ffffff;
+}
+
+.marca-container {
+  display: inline-flex;
+  flex-direction: column;
+  width: fit-content;
+}
+
+.marca-titulo {
+  color: var(--cor-destaque-amarelo);
+  border-bottom: 2px solid var(--cor-destaque-amarelo);
+  padding-bottom: 2px;
+  line-height: 1.1;
+}
+
+.marca-subtitulo {
+  color: var(--cor-despesa);
+  align-self: flex-end;
+  margin-top: 2px;
+  line-height: 1;
+}
+
+.item-menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ponto-ativo {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: var(--cor-destaque-amarelo);
+  flex-shrink: 0;
+}
+
+.ponto-inativo {
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background-color: #cbd5e1;
+  flex-shrink: 0;
+}
+
+.card-box {
+  background-color: var(--cor-fundo-card);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.card-resumo {
+  min-height: 132px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-saldo {
+  border: 2px solid var(--cor-borda-azul);
+}
+
+.valor-positivo {
+  color: var(--cor-receita);
+  font-weight: bold;
+}
+
+.valor-negativo {
+  color: var(--cor-despesa);
+  font-weight: bold;
+}
